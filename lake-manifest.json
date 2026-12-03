@@ -5,7 +5,7 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "f32f37d406d2ecb65c809c5e15618acaa783d8ac",
+   "rev": "f1db4624929d770093f7b16639725e7cbfe67904",
    "name": "Fast_multiplication",
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
